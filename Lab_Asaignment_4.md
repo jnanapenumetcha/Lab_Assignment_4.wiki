@@ -38,3 +38,27 @@ Result : Following are the examples
 
 ![](https://github.com/jnanapenumetcha/Lab_Assignment_4/blob/master/SpeechToText-master/Document/converted2.jpg)
 
+Wireframes:
+
+Login wireframe
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_4/blob/master/SpeechToText-master/Document/login_wireframe.png)
+
+Register wireframe
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_4/blob/master/SpeechToText-master/Document/register_wireframe.png)
+
+Home page wireframe
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_4/blob/master/SpeechToText-master/Document/home_wireframe.png)
+
+Wireframe where the user speaks 
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_4/blob/master/SpeechToText-master/Document/talk_wireframe.png)
+
+Wireframe where the speech is converted into text
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_4/blob/master/SpeechToText-master/Document/convereted_wireframe.png)
+
+
+
