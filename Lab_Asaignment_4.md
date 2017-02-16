@@ -28,7 +28,7 @@ On successful login, the app opens to the application page.
 
 Once the user,taps to speak then the following page opens up
 
-https://github.com/jnanapenumetcha/Lab_Assignment_4/blob/master/SpeechToText-master/Document/talk.jpg
+![](https://github.com/jnanapenumetcha/Lab_Assignment_4/blob/master/SpeechToText-master/Document/talk.jpg)
 
 Result : Following are the examples
 
